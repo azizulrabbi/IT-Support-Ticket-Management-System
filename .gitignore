@@ -1,0 +1,10 @@
+target/
+out/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.class
+*.log
+tickets.csv
