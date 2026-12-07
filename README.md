@@ -5,7 +5,6 @@
 | **Unit** | ICT711 Programming and Algorithms |
 | **Assessment** | Assessment 4 – Individual Java Application |
 | **Author** | Azizul Haque Rabbi |
-| **Student ID** | 20028062 |
 | **Language** | Java 17 |
 | **Build system** | Maven |
 | **GUI framework** | Java Swing |
